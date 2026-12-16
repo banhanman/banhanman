@@ -1,0 +1,32 @@
+{
+  "login": "banhanman",
+  "name": "HANMAN",
+  "tagline": "Full-stack developer: AI agents, Telegram bots, self-hosted infra",
+  "location": "Russia",
+  "about": [
+    {"msg": "shipping depo: a self-hosted hub for AI coding agents", "date": "Nov 2026"},
+    {"msg": "walt-pilot: the model trades, Python holds the risk limits", "date": "Oct 2026"},
+    {"msg": "wiring CRMs and POS systems together for business", "date": "Oct 2026"},
+    {"msg": "running my whole homelab on a Raspberry Pi 5", "date": "2026"},
+    {"msg": "built 20+ Telegram bots: VPN, OSINT, marketplaces", "date": "2025"},
+    {"msg": "init: hello, world", "date": "Feb 2022"}
+  ],
+  "stack": [
+    {"label": "Python", "abbr": "Py", "color": "#3572a5"},
+    {"label": "JavaScript", "abbr": "JS", "color": "#f1e05a"},
+    {"label": "TypeScript", "abbr": "TS", "color": "#3178c6"},
+    {"label": "Node.js", "abbr": "Nd", "color": "#5fa04e"},
+    {"label": "Telegram", "abbr": "Tg", "color": "#26a5e4"},
+    {"label": "Docker", "abbr": "Dk", "color": "#2496ed"},
+    {"label": "Linux", "abbr": "Lx", "color": "#e8a33d"},
+    {"label": "Raspberry Pi", "abbr": "Pi", "color": "#c51a4a"},
+    {"label": "Nginx", "abbr": "Nx", "color": "#009639"},
+    {"label": "Bash", "abbr": "Sh", "color": "#89e051"}
+  ],
+  "projects": [
+    {"repo": "depo"},
+    {"repo": "walt-pilot"},
+    {"repo": "HanOSINT-Explorer", "description": "Telegram bot for ethical OSINT: phone checks, social footprint, public data sources."},
+    {"repo": "SoftEtherVPN-Telegram-Manager", "description": "Private Telegram bot that runs a SoftEther VPN server: users, speed limits, sessions."}
+  ]
+}
